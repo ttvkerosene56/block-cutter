@@ -17,15 +17,7 @@ video — all in a single HTML file, right in your browser.
 
 ## Usage
 
-No build step or dependencies. Open `Block Cutter.html` in any modern browser
-and start editing.
-
-```sh
-# Just open it in your browser
-open "Block Cutter.html"      # macOS
-xdg-open "Block Cutter.html"  # Linux
-# or drag the file into any browser window
-```
+[Open Block Cutter on GitHub Pages](https://ttvkerosene56.github.io/block-cutter/) to start editing in your browser.
 
 ## Project structure
 
