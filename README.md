@@ -21,7 +21,7 @@ video — all in a single HTML file, right in your browser.
 
 ## Project structure
 
-- `Block Cutter.html` — the entire application (HTML + CSS + JS in one file)
+- `index.html` — the entire application (HTML + CSS + JS in one file)
 - `LICENSE` — MIT License
 
 ## License
